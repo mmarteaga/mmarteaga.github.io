@@ -1,0 +1,150 @@
+{
+  "source": "Arteaga dissertation, Tables 3.1-3.4; sample 1948Q1-2022Q3 (299 quarters) for the predictive regressions",
+  "regressor": "Change in the predicted credit spread expectation error (quarter t-1 to t). The expectation error is defined so that a rise means over-optimism: the spread the market expected, minus the spread that actually materialized.",
+  "significance_legend": "Tables 3.2-3.4: * p < 0.10, ** p < 0.05, *** p < 0.01 (Newey-West standard errors). Table 3.1's own printed footnote reads *** p < 0.001; its stars are transcribed as printed.",
+  "motivation": {
+    "text": "Even in the short modern sample where survey forecasts exist (Survey of Professional Forecasters, 2010Q1-2022Q3, 51 quarters), forecast errors are predictable: regressing the error (actual minus forecast) on the current spread gives -0.31 (SE 0.08), R-squared 0.26. When spreads are low, forecasters predict they will stay too low.",
+    "coefficient": -0.31,
+    "se": 0.08,
+    "stars": "***",
+    "r2": 0.26,
+    "n": 51,
+    "table": "Table 3.1"
+  },
+  "outcomes": [
+    {
+      "id": "gdp",
+      "label": "Real GDP growth",
+      "table": "Table 3.2",
+      "unit_note": "Coefficient on the change in predicted expectation error, log-difference of real GDP",
+      "headline_1sd": "A one-standard-deviation jump in the expectation error is associated with about a 3% decline in GDP growth at the one-year horizon.",
+      "cells": [
+        {
+          "h": 0,
+          "coef": -0.01,
+          "se": 0.006,
+          "stars": "",
+          "r2": 0.419
+        },
+        {
+          "h": 1,
+          "coef": -0.018,
+          "se": 0.013,
+          "stars": "",
+          "r2": 0.261
+        },
+        {
+          "h": 2,
+          "coef": -0.019,
+          "se": 0.012,
+          "stars": "",
+          "r2": 0.213
+        },
+        {
+          "h": 3,
+          "coef": -0.016,
+          "se": 0.011,
+          "stars": "",
+          "r2": 0.224
+        },
+        {
+          "h": 4,
+          "coef": -0.029,
+          "se": 0.01,
+          "stars": "***",
+          "r2": 0.233
+        }
+      ]
+    },
+    {
+      "id": "unemployment",
+      "label": "Change in the unemployment rate",
+      "table": "Table 3.3",
+      "unit_note": "Coefficient on the change in predicted expectation error, change in unemployment rate",
+      "headline_1sd": "A one-standard-deviation jump in the expectation error is associated with an average 1.68% increase in the unemployment rate over the next year; the effect is significant at every horizon.",
+      "cells": [
+        {
+          "h": 0,
+          "coef": 1.871,
+          "se": 0.903,
+          "stars": "**",
+          "r2": 0.319
+        },
+        {
+          "h": 1,
+          "coef": 1.654,
+          "se": 0.815,
+          "stars": "**",
+          "r2": 0.147
+        },
+        {
+          "h": 2,
+          "coef": 1.665,
+          "se": 0.82,
+          "stars": "**",
+          "r2": 0.189
+        },
+        {
+          "h": 3,
+          "coef": 1.598,
+          "se": 0.781,
+          "stars": "**",
+          "r2": 0.109
+        },
+        {
+          "h": 4,
+          "coef": 1.601,
+          "se": 0.766,
+          "stars": "**",
+          "r2": 0.192
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "label": "Private domestic investment growth",
+      "table": "Table 3.4",
+      "unit_note": "Coefficient on the change in predicted expectation error, log-difference of private domestic investment",
+      "headline_1sd": "A one-standard-deviation jump in the expectation error predicts a 2.9% decline in investment growth at the one-year horizon.",
+      "cells": [
+        {
+          "h": 0,
+          "coef": -0.019,
+          "se": 0.014,
+          "stars": "",
+          "r2": 0.213
+        },
+        {
+          "h": 1,
+          "coef": -0.026,
+          "se": 0.019,
+          "stars": "",
+          "r2": 0.189
+        },
+        {
+          "h": 2,
+          "coef": -0.021,
+          "se": 0.016,
+          "stars": "",
+          "r2": 0.181
+        },
+        {
+          "h": 3,
+          "coef": -0.024,
+          "se": 0.015,
+          "stars": "",
+          "r2": 0.193
+        },
+        {
+          "h": 4,
+          "coef": -0.029,
+          "se": 0.011,
+          "stars": "***",
+          "r2": 0.204
+        }
+      ]
+    }
+  ],
+  "validation": "The textual model is trained on the 51 quarters where SPF forecasts exist (2010Q1-2022Q3) and then run backwards to 1919. In 10-fold cross-validation, adding the textual factors raises in-sample R-squared from 0.57 to 0.69 (+21.5%) and out-of-sample R-squared from 0.41 to 0.52 (+26.8%).",
+  "caveat": "These regressions are predictive, not causal: as the chapter puts it, the approach “is merely predictive and cannot pinpoint the causal relationship between the expectation error and the macroeconomic indicators.”"
+}

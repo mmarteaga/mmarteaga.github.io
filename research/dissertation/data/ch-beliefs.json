@@ -1,0 +1,279 @@
+{
+  "source": "Arteaga dissertation, chapter 4: questions and scales from §4.2, type profiles from §4.3, payoff from Table 4.3",
+  "sample": "NY Fed Survey of Consumer Expectations, pooled cross-section, June 2013 - April 2022, 19,025 households",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Do you think you (and any family living with you) are financially better or worse off these days than 12 months ago?",
+      "options": [
+        "Much Worse Off",
+        "Somewhat Worse Off",
+        "About the Same",
+        "Somewhat Better",
+        "Better Off"
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Do you think you (and any family living with you) will be financially better or worse off 12 months from now than you are these days?",
+      "options": [
+        "Much Worse Off",
+        "Somewhat Worse Off",
+        "About the Same",
+        "Somewhat Better",
+        "Better Off"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Compared to 12 months ago, do you think it is generally harder or easier these days for people to obtain credit or loans?",
+      "options": [
+        "Harder",
+        "Somewhat harder",
+        "Equally easy or hard",
+        "Somewhat easier",
+        "Easier"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "And looking ahead, do you think that 12 months from now it will generally be harder or easier for people to obtain credit or loans than it is these days?",
+      "options": [
+        "Harder",
+        "Somewhat harder",
+        "Equally easy or hard",
+        "Somewhat easier",
+        "Easier"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Over the next 12 months, do you think there will be inflation or deflation?",
+      "options": [
+        "Inflation",
+        "Deflation"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Over the 12-month period between 24-36 months (from survey date), do you think there will be inflation or deflation?",
+      "options": [
+        "Inflation",
+        "Deflation"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Over the next 12 months, I expect my total household income to...",
+      "options": [
+        "Increase by 0% or more",
+        "Decrease by 0% or more"
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Over the next 12 months, I expect my total household spending to...",
+      "options": [
+        "Increase by 0% or more",
+        "Decrease by 0% or more"
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Twelve months from now, I expect my total taxes to...",
+      "options": [
+        "Increase by 0% or more",
+        "Decrease by 0% or more"
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Over the next 12 months, I expect the average home price to...",
+      "options": [
+        "Increase by 0% or more",
+        "Decrease by 0% or more"
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": 1,
+      "name": "Inconsistent / Uncertain",
+      "share": 33.0,
+      "blurb": "Personally fine, but expects a tougher world. This type feels about the same financially, yet thinks credit is getting harder and prices will rise: macro pessimism and personal optimism that never meet.",
+      "profile": [
+        {
+          "modal": 2,
+          "prob": 44.86
+        },
+        {
+          "modal": 2,
+          "prob": 44.88
+        },
+        {
+          "modal": 1,
+          "prob": 65.2
+        },
+        {
+          "modal": 1,
+          "prob": 60.1
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        }
+      ],
+      "range_note": "For questions 5-10 the dissertation prints only a range for this type: each of these answers carries a probability between 84.72% and 94.63%."
+    },
+    {
+      "id": 2,
+      "name": "Pessimistic",
+      "share": 15.5,
+      "blurb": "A stagflationary worldview: worse off now and next year, credit tightening, inflation ahead, and income falling, even as spending, taxes, and home prices rise.",
+      "profile": [
+        {
+          "modal": 1,
+          "prob": 47.85
+        },
+        {
+          "modal": 1,
+          "prob": 46.34
+        },
+        {
+          "modal": 1,
+          "prob": 32.86
+        },
+        {
+          "modal": 1,
+          "prob": 39.97
+        },
+        {
+          "modal": 0,
+          "prob": 87.96
+        },
+        {
+          "modal": 0,
+          "prob": 84.79
+        },
+        {
+          "modal": 1,
+          "prob": 55.11
+        },
+        {
+          "modal": 0,
+          "prob": 63.45
+        },
+        {
+          "modal": 0,
+          "prob": 81.53
+        },
+        {
+          "modal": 0,
+          "prob": 73.39
+        }
+      ],
+      "range_note": null
+    },
+    {
+      "id": 3,
+      "name": "Optimistic",
+      "share": 51.5,
+      "blurb": "The majority type. About the same today, somewhat better off next year, and the only type that does not expect credit to tighten.",
+      "profile": [
+        {
+          "modal": 2,
+          "prob": 41.14
+        },
+        {
+          "modal": 3,
+          "prob": 41.01
+        },
+        {
+          "modal": 2,
+          "prob": 49.98
+        },
+        {
+          "modal": 2,
+          "prob": 53.89
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        },
+        {
+          "modal": 0,
+          "prob": null
+        }
+      ],
+      "range_note": "For questions 5-10 the dissertation prints only a range for this type: each of these answers carries a probability between 84.05% and 93.52%."
+    }
+  ],
+  "payoff": {
+    "text": "Adding the three belief-type probabilities to a demographics-only model of 12-month inflation expectations nearly doubles its explanatory power: adjusted R-squared rises from 0.129 to 0.235 (Table 4.3).",
+    "effects": [
+      {
+        "type": 1,
+        "coef": 0.148,
+        "se": 0.107,
+        "stars": "",
+        "note": "not statistically significant"
+      },
+      {
+        "type": 2,
+        "coef": 0.934,
+        "se": 0.389,
+        "stars": "**",
+        "note": "raises a household's inflation forecast by 0.934 points, 22.7% of the sample mean forecast of about 4.2%"
+      },
+      {
+        "type": 3,
+        "coef": -1.027,
+        "se": 0.47,
+        "stars": "**",
+        "note": "lowers a household's inflation forecast by 1.027 points, about 25% of the mean forecast"
+      }
+    ],
+    "adj_r2_before": 0.129,
+    "adj_r2_after": 0.235,
+    "n": 19025
+  },
+  "dynamics": "The Pessimistic type spikes after the late-2013 government shutdown and during the COVID recession (2020 Q1-Q2), then persists: its average probability is 23.3% over the last 25 months of the sample versus 13% over the preceding 81 months. Type shares track outside indices: Pessimistic vs. the unemployment rate (Kendall's tau +0.649), Optimistic vs. OECD consumer confidence (+0.724), Inconsistent vs. monetary policy uncertainty (-0.254).",
+  "wedge": "Types 1 and 3 are near-twins except on credit: the Rao distance between them is 0.83 on credit versus a year ago and 0.70 on credit a year ahead, the largest gaps in Table 4.2. What separates the uncertain from the optimistic is not inflation or income. It is credit.",
+  "method": "Latent Dirichlet Allocation adapted for survey data (LDA-S). Each household is modeled as drawing on one information source (a belief type) at a time; a type is a probability distribution over the answers to the 10 questions. The number of types, K = 3, is chosen by BIC and is consistent with an identification bound of K <= 3.89. Estimation is by Gibbs-sampling MCMC (50,000 iterations, 10,000 burn-in). Households are grouped by the month they answered, because no demographic (age, numeracy, region, education, income) explains response differences across the board, while survey date is significant for every question (Table 4.1)."
+}
